@@ -34,6 +34,7 @@ export default function Home() {
             height={38}
             priority
           />
+          <h1>John</h1>
           <ol>
             <li>
               Get started by editing <code>pages/index.tsx</code>.
